@@ -1,13 +1,13 @@
 ## Getting started
-- [[Installation|Installation]]
-- [[Configuration|Configuration]]
+- [[Installation]]
+- [[Configuration]]
 
 ## Use
-- [[User Manual|User-Manual]]
-- [[Self Service|Self-Service]]
-- [[Permissions|Permissions]]
+- [[User-Manual]]
+- [[Self-Service]]
+- [[Permissions]]
 
 ## Reference
-- [[Architecture|Architecture]]
-- [[Database Schema|Database-Schema]]
-- [[Translation Guide|Translation-Guide]]
+- [[Architecture]]
+- [[Database-Schema]]
+- [[Translation-Guide]]

@@ -110,8 +110,8 @@ grants are cascaded), and deletes every `letter` row with
 
 ## Next steps
 
-- Hand out access via the **[[Permissions|Permissions]]** matrix.
+- Hand out access via the **[[Permissions]]** matrix.
 - Walk through the
-  **[[Configuration|Configuration]]** page.
+  **[[Configuration]]** page.
 - Build your first roster following the
-  **[[User Manual|User-Manual]]**.
+  **[[User-Manual]]**.

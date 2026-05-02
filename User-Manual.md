@@ -2,7 +2,7 @@
 
 This page walks through the manager / scheduler workflow end to end.
 For the staff (claim/drop/swap) view, see
-**[[Self-Service|Self-Service]]**.
+**[[Self-Service]]**.
 
 ## Concepts
 

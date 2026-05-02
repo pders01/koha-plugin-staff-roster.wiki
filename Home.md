@@ -9,47 +9,47 @@ internals live alongside it.
 
 ### For administrators
 
-- **[[Installation|Installation]]** — package, upload, install,
+- **[[Installation]]** — package, upload, install,
   initial permissions
-- **[[Configuration|Configuration]]** — every field on the
+- **[[Configuration]]** — every field on the
   configure page, what it does, and which downstream behaviour it
   changes
-- **[[Permissions|Permissions]]** — sub-permission catalogue and
+- **[[Permissions]]** — sub-permission catalogue and
   who needs what
-- **[[User Manual|User-Manual]]** — manager + scheduler workflow:
+- **[[User-Manual]]** — manager + scheduler workflow:
   build a roster, define slots, assign staff, manage exceptions,
   approve swaps
 
 ### For staff (self-service)
 
-- **[[Self-Service|Self-Service]]** — claim open shifts, see your
+- **[[Self-Service]]** — claim open shifts, see your
   own week, drop a shift, request a swap
 - **[Email reminders](User-Manual.md#email-reminders)** — what they
   look like, how to opt out (admins) or customise the template
 
 ### For developers
 
-- **[[Architecture|Architecture]]** — how the pieces fit together
+- **[[Architecture]]** — how the pieces fit together
   (module + controllers + Lit grid + locale flow)
-- **[[Database Schema|Database-Schema]]** — table-by-table layout,
+- **[[Database-Schema]]** — table-by-table layout,
   foreign keys, RRule storage
-- **[[Translation guide|Translation-Guide]]** — add a new locale,
+- **[[Translation-Guide]]** — add a new locale,
   extend the dictionary
 
 ## Quick reference
 
 | Need to… | Page |
 |---|---|
-| Bring up a fresh install | [[Installation|Installation]] |
-| Change defaults / behaviour flags | [[Configuration|Configuration]] |
-| Grant the right access to a staff role | [[Permissions|Permissions]] |
+| Bring up a fresh install | [[Installation]] |
+| Change defaults / behaviour flags | [[Configuration]] |
+| Grant the right access to a staff role | [[Permissions]] |
 | Build the first roster | [User Manual: Building a roster](User-Manual.md#building-a-roster) |
 | Schedule recurring shifts | [User Manual: Time slots](User-Manual.md#time-slots) |
 | Mark a holiday or one-off closure | [User Manual: Exceptions](User-Manual.md#exceptions) |
-| Let staff drop / claim shifts themselves | [[Self-Service|Self-Service]] |
+| Let staff drop / claim shifts themselves | [[Self-Service]] |
 | Approve / reject a swap | [User Manual: Swaps](User-Manual.md#swaps) |
 | Customise the reminder email | [User Manual: Email reminders](User-Manual.md#email-reminders) |
-| Translate the UI to a new language | [[Translation Guide|Translation-Guide]] |
+| Translate the UI to a new language | [[Translation-Guide]] |
 
 ## What this plugin does not do
 
